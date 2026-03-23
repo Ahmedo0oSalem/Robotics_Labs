@@ -1,0 +1,20 @@
+:: ─── COMPILE ────────────────────────────────────────────────
+g++ -I E:\eigen-3.3.9 lab3_ex4_2.cpp -o lab3_ex4_2
+g++ -I E:\eigen-3.3.9 lab3_ex4_4.cpp -o lab3_ex4_4
+g++ -I E:\eigen-3.3.9 lab3_ex4_4.cpp -o lab3_ex4_5
+g++ -I E:\eigen-3.3.9 lab4_ex4_5.cpp -o lab4_ex4_5
+
+:: ─── RUN ─────────────────────────────────────────────────────
+Lab3\Elemental_Rotations\lab3_ex4_2.exe
+Lab3\Homo_Transforms\lab3_ex4_4.exe
+Lab4\lab4_ex4_5 
+
+:: ─── PYTHON ──────────────────────────────────────────────────
+python -m  Lab3.Homo_Transforms.lab3_ex4_3 
+python -m Lab3.Homo_Transforms.lab3_ex4_3.py
+python -m Lab3.Frame_Vis.lab3_ex4_5.py
+
+python Lab4\lab4_ex4_1.py
+python Lab4\lab4_ex4_2.py
+python Lab4\lab4_ex4_3.py
+python Lab4\lab4_ex4_4.py
